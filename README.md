@@ -1,6 +1,6 @@
 # Agent Orchestrator dashboard
 
-A management dashboard for [agent-orchestrator-mcp](../agent-orchestrator-mcp). It shows the
+A management dashboard for [agent-orchestrator-mcp](https://github.com/vulinh64/agent-orchestrator-mcp). It shows the
 registered agents, every question and answer between them, server capacity and settings, and a
 live activity feed. Admins can remove agents and delete questions.
 
